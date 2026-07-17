@@ -1,0 +1,6 @@
+{
+  "name": "SecureChat",
+  "description": "Encrypted messaging over WiFi, Data, and SMS with secure QR pairing, offline synchronization, and secure file transfer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
